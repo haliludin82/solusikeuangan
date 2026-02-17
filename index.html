@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Solusi Keuangan Anda | Restrukturisasi KTA & Konsultan Hutang Terpercaya
+    </title>
+    <meta
+      name="description"
+      content="Kuasai kembali keuangan Anda bersama Solusi Keuangan Anda. Layanan restrukturisasi KTA dan konsultan hutang profesional untuk solusi cicilan berat yang legal."
+    />
+    <meta
+      name="keywords"
+      content="restrukturisasi KTA, konsultan hutang, solusi cicilan berat, manajemen hutang, mediasi perbankan, Solusi Keuangan Anda"
+    />
+
+    <!-- FAQ Schema Markup -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Apa itu restrukturisasi KTA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Restrukturisasi KTA adalah upaya meringankan beban cicilan melalui negosiasi legal dengan pihak bank untuk mendapatkan perpanjangan tenor atau penurunan bunga."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Apakah layanan Solusi Keuangan Anda legal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ya, kami bergerak sebagai konsultan manajemen keuangan yang membantu proses mediasi secara profesional sesuai dengan regulasi perbankan yang berlaku."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --primary: #1a365d;
+        --secondary: #2b6cb0;
+        --accent: #f6ad55;
+        --success: #38a169;
+        --text-dark: #2d3748;
+        --text-light: #718096;
+        --bg-light: #f7fafc;
+        --white: #ffffff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      body {
+        background-color: var(--bg-light);
+        color: var(--text-dark);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      /* Header & Navigation */
+      header {
+        background: var(--white);
+        padding: 0.5rem 0;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo-container {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        gap: 12px;
+      }
+
+      .logo-img {
+        height: 160px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+      }
+
+      .brand-name {
+        font-weight: 800;
+        font-size: 1.2rem;
+        color: var(--primary);
+        line-height: 1.1;
+      }
+
+      .btn-nav {
+        background: var(--primary);
+        color: var(--white);
+        padding: 0.6rem 1.2rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: 0.3s;
+      }
+
+      /* Hero Section */
+      .hero {
+        padding: 5rem 0 3rem;
+        background: linear-gradient(135deg, #1a365d 0%, #2b6cb0 100%);
+        color: var(--white);
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+        margin-bottom: 1.5rem;
+        font-weight: 800;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-badge {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 0.5rem 1rem;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        display: inline-block;
+        margin-bottom: 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      /* CTA Buttons */
+      .btn-main {
+        display: inline-block;
+        background: var(--accent);
+        color: var(--primary);
+        padding: 1rem 2.5rem;
+        border-radius: 50px;
+        font-weight: 800;
+        text-decoration: none;
+        font-size: 1.1rem;
+        box-shadow: 0 4px 15px rgba(246, 173, 85, 0.4);
+        transition: transform 0.2s;
+      }
+
+      .btn-main:hover {
+        transform: translateY(-3px);
+      }
+
+      .trust-micro {
+        display: block;
+        margin-top: 1rem;
+        font-size: 0.8rem;
+        opacity: 0.8;
+      }
+
+      /* Problem Section */
+      .problem {
+        padding: 4rem 0;
+        background: var(--white);
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .section-title h2 {
+        font-size: 2rem;
+        color: var(--primary);
+        margin-bottom: 1rem;
+      }
+
+      .problem-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+
+      .problem-card {
+        padding: 2rem;
+        background: #fff5f5;
+        border-left: 5px solid #feb2b2;
+        border-radius: 8px;
+      }
+
+      /* Benefit Section */
+      .benefits {
+        padding: 4rem 0;
+      }
+
+      .benefit-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+      }
+
+      .benefit-item {
+        background: var(--white);
+        padding: 2rem;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      }
+
+      .benefit-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      /* Social Proof */
+      .proof {
+        background: var(--primary);
+        color: var(--white);
+        padding: 3rem 0;
+        text-align: center;
+      }
+
+      .stat-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+      }
+
+      .stat-item h3 {
+        font-size: 2.5rem;
+        color: var(--accent);
+      }
+
+      /* FAQ Section */
+      .faq {
+        padding: 4rem 0;
+        background: var(--white);
+      }
+
+      .faq-item {
+        margin-bottom: 1.5rem;
+        border-bottom: 1px solid #edf2f7;
+        padding-bottom: 1rem;
+      }
+
+      .faq-question {
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+
+      /* Sticky CTA Mobile */
+      .sticky-cta {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        padding: 0.8rem;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+        display: none;
+        z-index: 999;
+      }
+
+      .btn-whatsapp-sticky {
+        display: block;
+        background: #25d366;
+        color: white;
+        text-align: center;
+        padding: 0.8rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1rem;
+      }
+
+      /* Footer */
+      footer {
+        background: #1a202c;
+        color: #a0aec0;
+        padding: 3rem 0;
+        text-align: center;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 1.8rem;
+        }
+        .stat-grid {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+        .sticky-cta {
+          display: block;
+        }
+        .hero {
+          padding-bottom: 5rem;
+        }
+        .brand-name {
+          font-size: 1rem;
+        }
+        .logo-img {
+          height: 80px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <a href="#" class="logo-container">
+            <img
+              src="logo.png"
+              alt="Logo Solusi Keuangan Anda"
+              class="logo-img"
+              onerror="
+                // this.src = 'https://via.placeholder.com/150x150?text=LOGO'
+              "
+            />
+            <!--<span class="brand-name">Solusi Keuangan<br />Anda</span>-->
+          </a>
+          <a href="https://wa.me/6281584294008" class="btn-nav"
+            >Konsultasi Gratis</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge">🛡️ Konsultan Hutang Legal & Profesional</span>
+        <h1>
+          Hentikan Gali Lubang Tutup Lubang, Mulai Restrukturisasi KTA Anda Hari
+          Ini
+        </h1>
+        <p>
+          Bersama <strong>Solusi Keuangan Anda</strong>, kami membantu Anda
+          melakukan mediasi dengan pihak bank untuk mendapatkan solusi cicilan
+          berat yang lebih manusiawi.
+        </p>
+
+        <a href="https://wa.me/6281584294008" class="btn-main"
+          >Tanya Solusi Sekarang</a
+        >
+        <span class="trust-micro"
+          >✅ Privasi terjaga 100% | Bebas biaya admin di awal</span
+        >
+      </div>
+    </section>
+
+    <section class="problem">
+      <div class="container">
+        <div class="section-title">
+          <h2>Apakah Anda Mengalami Ini?</h2>
+          <p>
+            Jangan biarkan hutang mengontrol hidup Anda. Kami punya solusinya.
+          </p>
+        </div>
+        <div class="problem-grid">
+          <div class="problem-card">
+            <strong>💸 Cicilan Melebihi Gaji</strong>
+            <p>
+              Setiap bulan hanya bekerja untuk membayar bunga tanpa mengurangi
+              pokok hutang.
+            </p>
+          </div>
+          <div class="problem-card">
+            <strong>📞 Teror Penagihan</strong>
+            <p>
+              Merasa cemas setiap kali telepon berdering karena takut tekanan
+              dari pihak penagih.
+            </p>
+          </div>
+          <div class="problem-card">
+            <strong>🛑 BI Checking Rusak</strong>
+            <p>
+              Sulit mengajukan kredit masa depan karena riwayat pembayaran yang
+              berantakan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div style="text-align: center; padding: 2rem 0; background: #f0f4f8">
+      <a
+        href="https://wa.me/6281584294008"
+        class="btn-main"
+        style="background: var(--primary); color: white"
+        >Hubungi Konsultan Kami</a
+      >
+    </div>
+
+    <section class="benefits">
+      <div class="container">
+        <div class="section-title">
+          <h2>Kenapa Solusi Keuangan Anda?</h2>
+          <p>
+            Pendekatan profesional, legal, dan transparan untuk masa depan Anda.
+          </p>
+        </div>
+        <div class="benefit-grid">
+          <div class="benefit-item">
+            <div class="benefit-icon">📉</div>
+            <h3>Keringanan Cicilan</h3>
+            <p>
+              Potensi penurunan nominal cicilan hingga 50% melalui skema
+              restrukturisasi resmi.
+            </p>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">📅</div>
+            <h3>Perpanjangan Tenor</h3>
+            <p>
+              Mendapatkan waktu pelunasan yang lebih panjang sesuai kemampuan
+              finansial saat ini.
+            </p>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">🤝</div>
+            <h3>Mediasi Profesional</h3>
+            <p>
+              Kami yang melakukan komunikasi dengan bank, Anda fokus memperbaiki
+              ekonomi keluarga.
+            </p>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon">📜</div>
+            <h3>Edukasi Finansial</h3>
+            <p>
+              Bukan sekadar bayar hutang, kami ajarkan cara mengelola uang agar
+              tidak terjerat kembali.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof">
+      <div class="container">
+        <div class="stat-grid">
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Klien Terbantu</p>
+          </div>
+          <div class="stat-item">
+            <h3>Rp 10M+</h3>
+            <p>Total Hutang Teresolusi</p>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Dukungan Konsultasi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div style="text-align: center; padding: 4rem 0">
+      <div class="container">
+        <h2>Hanya 3 Langkah Menuju Kebebasan Finansial</h2>
+        <br />
+        <p>1. Konsultasi Gratis -> 2. Analisis Kasus -> 3. Eksekusi Mediasi</p>
+        <br /><br />
+        <a href="https://wa.me/6281584294008" class="btn-main"
+          >Dapatkan Rencana Restrukturisasi</a
+        >
+        <span class="trust-micro"
+          >Tanpa janji manis, bicara data dan legalitas bersama Solusi Keuangan
+          Anda.</span
+        >
+      </div>
+    </div>
+
+    <section class="faq">
+      <div class="container">
+        <div class="section-title">
+          <h2>Pertanyaan Umum (FAQ)</h2>
+        </div>
+        <div class="faq-item">
+          <span class="faq-question">Apakah hutang saya otomatis lunas?</span>
+          <p>
+            Tidak. Solusi Keuangan Anda membantu melakukan restrukturisasi agar
+            cicilan lebih ringan dan terjangkau, bukan menghilangkan kewajiban
+            secara ilegal.
+          </p>
+        </div>
+        <div class="faq-item">
+          <span class="faq-question"
+            >Berapa lama proses mediasi berlangsung?</span
+          >
+          <p>
+            Tergantung kebijakan masing-masing bank, biasanya proses memakan
+            waktu 2 hingga 4 minggu kerja.
+          </p>
+        </div>
+        <div class="faq-item">
+          <span class="faq-question"
+            >Apakah data saya aman di Solusi Keuangan Anda?</span
+          >
+          <p>
+            Sangat aman. Kami menjunjung tinggi kode etik kerahasiaan data klien
+            sesuai UU Perlindungan Data Pribadi.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p><strong>Solusi Keuangan Anda</strong></p>
+        <p>Layanan Manajemen Keuangan & Mediasi Perbankan</p>
+        <p style="margin-top: 1rem; font-size: 0.75rem">
+          Disclaimer: Kami bukan lembaga keuangan/bank. Solusi Keuangan Anda
+          adalah konsultan independen yang membantu proses negosiasi secara
+          legal.
+        </p>
+        <p style="margin-top: 2rem">
+          &copy; 2024 Solusi Keuangan Anda. Semua hak dilindungi.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Sticky CTA Mobile -->
+    <div class="sticky-cta">
+      <a href="https://wa.me/6281584294008" class="btn-whatsapp-sticky">
+        💬 Chat via WhatsApp (Konsultasi Gratis)
+      </a>
+    </div>
+  </body>
+</html>
